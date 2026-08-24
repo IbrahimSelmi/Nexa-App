@@ -325,6 +325,7 @@ fun LuxuryCartCard(item: CartItem, onRemove: () -> Unit, onQuantityChange: (Int)
                     horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically
                 ) {
+
                     Row(
                         modifier = Modifier
                             .clip(RoundedCornerShape(8.dp))

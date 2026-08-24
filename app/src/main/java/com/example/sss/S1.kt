@@ -218,7 +218,7 @@ fun NexaLuxuryBanner() {
                 contentAlignment = Alignment.Center
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.t2),
+                    painter = painterResource(id = R.drawable.t1),
                     contentDescription = "Offer Image",
                     modifier = Modifier.fillMaxSize(),
                     contentScale = ContentScale.Crop, alignment = Alignment.BottomCenter
