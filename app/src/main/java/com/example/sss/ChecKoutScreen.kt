@@ -273,7 +273,6 @@ fun CheckoutScreen(navController: NavController) {
         }
     }
 }
-
 @Composable
 fun LuxuryCartCard(item: CartItem, onRemove: () -> Unit, onQuantityChange: (Int) -> Unit) {
     Card(
